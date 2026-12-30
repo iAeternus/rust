@@ -42,15 +42,15 @@ LL |     assert_eq!(a, v);
    |
    = help: the trait `PartialEq<Vec<{integer}>>` is not implemented for `[{integer}; 3]`
    = help: the following other types implement trait `PartialEq<Rhs>`:
+             `&[T; N]` implements `PartialEq<VecDeque<U, A>>`
              `&[T]` implements `PartialEq<Cow<'_, [U]>>`
              `&[T]` implements `PartialEq<Vec<U, A>>`
+             `&[T]` implements `PartialEq<VecDeque<U, A>>`
              `&[T]` implements `PartialEq<[U; N]>`
              `&[u8; N]` implements `PartialEq<ByteStr>`
              `&[u8; N]` implements `PartialEq<ByteString>`
              `&[u8]` implements `PartialEq<ByteStr>`
-             `&[u8]` implements `PartialEq<ByteString>`
-             `&mut [T]` implements `PartialEq<Cow<'_, [U]>>`
-           and 13 others
+           and 18 others
    = note: `Vec<{integer}>` implements `PartialEq<[{integer}; 3]>`
 
 error[E0277]: can't compare `{integer}` with `T`
